@@ -1,0 +1,154 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="waypoint">
+    <static>true</static>
+    
+    <link name="rep_link">
+      <pose>0 -20 0 0 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/REP.stl</uri>
+            <scale>0.1 0.1 0.1</scale> </mesh>
+        </geometry>
+        <material> <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/REP.stl</uri>
+            <scale>0.001 0.001 0.00002</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+    
+    <link name="wp1_link">
+      <pose>100 0 40 1.57 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp1.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp1.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wp2_link">
+      <pose>300 0 40 1.57 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp2.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp2.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wp3_link">
+      <pose>500 -100 40 1.57 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp3.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp3.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wp4_link">
+      <pose>500 200 40 1.57 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp4.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp4.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wp5_link">
+      <pose>300 20 40 1.57 0 -1.57</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp5.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://waypoint/meshes/wp5.stl</uri>
+            <scale>0.1 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

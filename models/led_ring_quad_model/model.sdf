@@ -1,0 +1,3021 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="led_ring_quad_model">
+    <static>false</static> 
+    <pose>0 0 0 0 0 0</pose>
+    
+    <link name="ring_center_link">
+      <pose>0 0 0 0 0 0</pose>
+      
+      <inertial>
+        <mass>0.2</mass>
+        <inertia>
+          <ixx>0.001</ixx><iyy>0.001</iyy><izz>0.001</izz>
+          <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz>
+        </inertia>
+      </inertial>
+      
+      
+      <visual name="led_visual_0">
+        <pose>0.35 0.15 0 0 0 0.0</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_0" type="spot">
+        <pose>0.35 0.15 0.01 0 -1.5707 0.0</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_1">
+        <pose>0.3496053456856543 0.16255810390586267 0 0 0 0.06283185307179587</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_1" type="spot">
+        <pose>0.3496053456856543 0.16255810390586267 0.01 0 -1.5707 0.06283185307179587</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_2">
+        <pose>0.34842294026289555 0.17506664671286085 0 0 0 0.12566370614359174</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_2" type="spot">
+        <pose>0.34842294026289555 0.17506664671286085 0.01 0 -1.5707 0.12566370614359174</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_3">
+        <pose>0.34645745014573776 0.18747626291714492 0 0 0 0.1884955592153876</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_3" type="spot">
+        <pose>0.34645745014573776 0.18747626291714492 0.01 0 -1.5707 0.1884955592153876</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_4">
+        <pose>0.34371663222572624 0.19973797743297095 0 0 0 0.25132741228718347</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_4" type="spot">
+        <pose>0.34371663222572624 0.19973797743297095 0.01 0 -1.5707 0.25132741228718347</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_5">
+        <pose>0.3402113032590307 0.21180339887498947 0 0 0 0.3141592653589793</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_5" type="spot">
+        <pose>0.3402113032590307 0.21180339887498947 0.01 0 -1.5707 0.3141592653589793</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_6">
+        <pose>0.33595529717765027 0.2236249105369356 0 0 0 0.3769911184307752</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_6" type="spot">
+        <pose>0.33595529717765027 0.2236249105369356 0.01 0 -1.5707 0.3769911184307752</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_7">
+        <pose>0.33096541049320394 0.23515585831301455 0 0 0 0.4398229715025711</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_7" type="spot">
+        <pose>0.33096541049320394 0.23515585831301455 0.01 0 -1.5707 0.4398229715025711</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_8">
+        <pose>0.3252613360087727 0.24635073482034306 0 0 0 0.5026548245743669</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_8" type="spot">
+        <pose>0.3252613360087727 0.24635073482034306 0.01 0 -1.5707 0.5026548245743669</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_9">
+        <pose>0.318865585100403 0.25716535899579934 0 0 0 0.5654866776461628</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_9" type="spot">
+        <pose>0.318865585100403 0.25716535899579934 0.01 0 -1.5707 0.5654866776461628</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_10">
+        <pose>0.31180339887498953 0.26755705045849465 0 0 0 0.6283185307179586</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_10" type="spot">
+        <pose>0.31180339887498953 0.26755705045849465 0.01 0 -1.5707 0.6283185307179586</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_11">
+        <pose>0.30410264855515784 0.27748479794973796 0 0 0 0.6911503837897546</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_11" type="spot">
+        <pose>0.30410264855515784 0.27748479794973796 0.01 0 -1.5707 0.6911503837897546</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_12">
+        <pose>0.2957937254842823 0.28690942118573776 0 0 0 0.7539822368615504</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_12" type="spot">
+        <pose>0.2957937254842823 0.28690942118573776 0.01 0 -1.5707 0.7539822368615504</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_13">
+        <pose>0.2869094211857377 0.2957937254842823 0 0 0 0.8168140899333463</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_13" type="spot">
+        <pose>0.2869094211857377 0.2957937254842823 0.01 0 -1.5707 0.8168140899333463</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_14">
+        <pose>0.2774847979497379 0.3041026485551579 0 0 0 0.8796459430051422</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_14" type="spot">
+        <pose>0.2774847979497379 0.3041026485551579 0.01 0 -1.5707 0.8796459430051422</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_15">
+        <pose>0.2675570504584946 0.31180339887498953 0 0 0 0.942477796076938</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_15" type="spot">
+        <pose>0.2675570504584946 0.31180339887498953 0.01 0 -1.5707 0.942477796076938</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_16">
+        <pose>0.2571653589957993 0.318865585100403 0 0 0 1.0053096491487339</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_16" type="spot">
+        <pose>0.2571653589957993 0.318865585100403 0.01 0 -1.5707 1.0053096491487339</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_17">
+        <pose>0.24635073482034303 0.3252613360087727 0 0 0 1.0681415022205298</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_17" type="spot">
+        <pose>0.24635073482034303 0.3252613360087727 0.01 0 -1.5707 1.0681415022205298</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_18">
+        <pose>0.23515585831301453 0.33096541049320394 0 0 0 1.1309733552923256</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_18" type="spot">
+        <pose>0.23515585831301453 0.33096541049320394 0.01 0 -1.5707 1.1309733552923256</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_19">
+        <pose>0.22362491053693556 0.33595529717765027 0 0 0 1.1938052083641215</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_19" type="spot">
+        <pose>0.22362491053693556 0.33595529717765027 0.01 0 -1.5707 1.1938052083641215</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_20">
+        <pose>0.2118033988749895 0.3402113032590307 0 0 0 1.2566370614359172</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_20" type="spot">
+        <pose>0.2118033988749895 0.3402113032590307 0.01 0 -1.5707 1.2566370614359172</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_21">
+        <pose>0.19973797743297095 0.34371663222572624 0 0 0 1.3194689145077132</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_21" type="spot">
+        <pose>0.19973797743297095 0.34371663222572624 0.01 0 -1.5707 1.3194689145077132</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_22">
+        <pose>0.1874762629171449 0.34645745014573776 0 0 0 1.3823007675795091</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_22" type="spot">
+        <pose>0.1874762629171449 0.34645745014573776 0.01 0 -1.5707 1.3823007675795091</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_23">
+        <pose>0.17506664671286085 0.34842294026289555 0 0 0 1.4451326206513049</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_23" type="spot">
+        <pose>0.17506664671286085 0.34842294026289555 0.01 0 -1.5707 1.4451326206513049</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_24">
+        <pose>0.16255810390586264 0.3496053456856543 0 0 0 1.5079644737231008</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_24" type="spot">
+        <pose>0.16255810390586264 0.3496053456856543 0.01 0 -1.5707 1.5079644737231008</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_25">
+        <pose>-0.15000000000000002 0.35 0 0 0 1.5707963267948968</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_25" type="spot">
+        <pose>-0.15000000000000002 0.35 0.01 0 -1.5707 1.5707963267948968</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_26">
+        <pose>-0.16255810390586267 0.3496053456856543 0 0 0 1.6336281798666925</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_26" type="spot">
+        <pose>-0.16255810390586267 0.3496053456856543 0.01 0 -1.5707 1.6336281798666925</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_27">
+        <pose>-0.17506664671286087 0.34842294026289555 0 0 0 1.6964600329384885</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_27" type="spot">
+        <pose>-0.17506664671286087 0.34842294026289555 0.01 0 -1.5707 1.6964600329384885</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_28">
+        <pose>-0.18747626291714498 0.3464574501457377 0 0 0 1.7592918860102844</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_28" type="spot">
+        <pose>-0.18747626291714498 0.3464574501457377 0.01 0 -1.5707 1.7592918860102844</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_29">
+        <pose>-0.19973797743297098 0.34371663222572624 0 0 0 1.8221237390820801</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_29" type="spot">
+        <pose>-0.19973797743297098 0.34371663222572624 0.01 0 -1.5707 1.8221237390820801</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_30">
+        <pose>-0.2118033988749895 0.3402113032590307 0 0 0 1.884955592153876</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_30" type="spot">
+        <pose>-0.2118033988749895 0.3402113032590307 0.01 0 -1.5707 1.884955592153876</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_31">
+        <pose>-0.2236249105369356 0.33595529717765027 0 0 0 1.9477874452256718</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_31" type="spot">
+        <pose>-0.2236249105369356 0.33595529717765027 0.01 0 -1.5707 1.9477874452256718</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_32">
+        <pose>-0.23515585831301455 0.33096541049320394 0 0 0 2.0106192982974678</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_32" type="spot">
+        <pose>-0.23515585831301455 0.33096541049320394 0.01 0 -1.5707 2.0106192982974678</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_33">
+        <pose>-0.2463507348203431 0.3252613360087727 0 0 0 2.0734511513692637</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_33" type="spot">
+        <pose>-0.2463507348203431 0.3252613360087727 0.01 0 -1.5707 2.0734511513692637</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_34">
+        <pose>-0.2571653589957994 0.31886558510040297 0 0 0 2.1362830044410597</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_34" type="spot">
+        <pose>-0.2571653589957994 0.31886558510040297 0.01 0 -1.5707 2.1362830044410597</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_35">
+        <pose>-0.2675570504584946 0.31180339887498953 0 0 0 2.199114857512855</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_35" type="spot">
+        <pose>-0.2675570504584946 0.31180339887498953 0.01 0 -1.5707 2.199114857512855</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_36">
+        <pose>-0.27748479794973796 0.3041026485551579 0 0 0 2.261946710584651</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_36" type="spot">
+        <pose>-0.27748479794973796 0.3041026485551579 0.01 0 -1.5707 2.261946710584651</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_37">
+        <pose>-0.28690942118573776 0.2957937254842823 0 0 0 2.324778563656447</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_37" type="spot">
+        <pose>-0.28690942118573776 0.2957937254842823 0.01 0 -1.5707 2.324778563656447</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_38">
+        <pose>-0.29579372548428234 0.2869094211857377 0 0 0 2.387610416728243</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_38" type="spot">
+        <pose>-0.29579372548428234 0.2869094211857377 0.01 0 -1.5707 2.387610416728243</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_39">
+        <pose>-0.3041026485551579 0.2774847979497379 0 0 0 2.450442269800039</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_39" type="spot">
+        <pose>-0.3041026485551579 0.2774847979497379 0.01 0 -1.5707 2.450442269800039</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_40">
+        <pose>-0.3118033988749895 0.26755705045849465 0 0 0 2.5132741228718345</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_40" type="spot">
+        <pose>-0.3118033988749895 0.26755705045849465 0.01 0 -1.5707 2.5132741228718345</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_41">
+        <pose>-0.318865585100403 0.25716535899579934 0 0 0 2.5761059759436304</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_41" type="spot">
+        <pose>-0.318865585100403 0.25716535899579934 0.01 0 -1.5707 2.5761059759436304</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_42">
+        <pose>-0.3252613360087727 0.24635073482034303 0 0 0 2.6389378290154264</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_42" type="spot">
+        <pose>-0.3252613360087727 0.24635073482034303 0.01 0 -1.5707 2.6389378290154264</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_43">
+        <pose>-0.33096541049320394 0.2351558583130145 0 0 0 2.7017696820872223</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_43" type="spot">
+        <pose>-0.33096541049320394 0.2351558583130145 0.01 0 -1.5707 2.7017696820872223</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_44">
+        <pose>-0.33595529717765027 0.22362491053693556 0 0 0 2.7646015351590183</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_44" type="spot">
+        <pose>-0.33595529717765027 0.22362491053693556 0.01 0 -1.5707 2.7646015351590183</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_45">
+        <pose>-0.3402113032590307 0.21180339887498942 0 0 0 2.8274333882308142</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_45" type="spot">
+        <pose>-0.3402113032590307 0.21180339887498942 0.01 0 -1.5707 2.8274333882308142</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_46">
+        <pose>-0.34371663222572624 0.19973797743297095 0 0 0 2.8902652413026098</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_46" type="spot">
+        <pose>-0.34371663222572624 0.19973797743297095 0.01 0 -1.5707 2.8902652413026098</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_47">
+        <pose>-0.34645745014573776 0.18747626291714492 0 0 0 2.9530970943744057</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_47" type="spot">
+        <pose>-0.34645745014573776 0.18747626291714492 0.01 0 -1.5707 2.9530970943744057</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_48">
+        <pose>-0.34842294026289555 0.17506664671286082 0 0 0 3.0159289474462017</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_48" type="spot">
+        <pose>-0.34842294026289555 0.17506664671286082 0.01 0 -1.5707 3.0159289474462017</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_49">
+        <pose>-0.3496053456856543 0.16255810390586262 0 0 0 3.0787608005179976</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_49" type="spot">
+        <pose>-0.3496053456856543 0.16255810390586262 0.01 0 -1.5707 3.0787608005179976</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_50">
+        <pose>-0.35 -0.15000000000000005 0 0 0 3.1415926535897936</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_50" type="spot">
+        <pose>-0.35 -0.15000000000000005 0.01 0 -1.5707 3.1415926535897936</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_51">
+        <pose>-0.3496053456856543 -0.16255810390586267 0 0 0 3.204424506661589</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_51" type="spot">
+        <pose>-0.3496053456856543 -0.16255810390586267 0.01 0 -1.5707 3.204424506661589</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_52">
+        <pose>-0.34842294026289555 -0.17506664671286085 0 0 0 3.267256359733385</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_52" type="spot">
+        <pose>-0.34842294026289555 -0.17506664671286085 0.01 0 -1.5707 3.267256359733385</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_53">
+        <pose>-0.3464574501457377 -0.18747626291714495 0 0 0 3.330088212805181</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_53" type="spot">
+        <pose>-0.3464574501457377 -0.18747626291714495 0.01 0 -1.5707 3.330088212805181</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_54">
+        <pose>-0.34371663222572624 -0.199737977432971 0 0 0 3.392920065876977</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_54" type="spot">
+        <pose>-0.34371663222572624 -0.199737977432971 0.01 0 -1.5707 3.392920065876977</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_55">
+        <pose>-0.3402113032590307 -0.21180339887498956 0 0 0 3.455751918948773</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_55" type="spot">
+        <pose>-0.3402113032590307 -0.21180339887498956 0.01 0 -1.5707 3.455751918948773</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_56">
+        <pose>-0.33595529717765027 -0.22362491053693567 0 0 0 3.518583772020569</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_56" type="spot">
+        <pose>-0.33595529717765027 -0.22362491053693567 0.01 0 -1.5707 3.518583772020569</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_57">
+        <pose>-0.33096541049320394 -0.23515585831301453 0 0 0 3.5814156250923643</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_57" type="spot">
+        <pose>-0.33096541049320394 -0.23515585831301453 0.01 0 -1.5707 3.5814156250923643</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_58">
+        <pose>-0.3252613360087727 -0.2463507348203431 0 0 0 3.6442474781641603</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_58" type="spot">
+        <pose>-0.3252613360087727 -0.2463507348203431 0.01 0 -1.5707 3.6442474781641603</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_59">
+        <pose>-0.31886558510040297 -0.25716535899579934 0 0 0 3.7070793312359562</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_59" type="spot">
+        <pose>-0.31886558510040297 -0.25716535899579934 0.01 0 -1.5707 3.7070793312359562</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_60">
+        <pose>-0.3118033988749894 -0.26755705045849465 0 0 0 3.769911184307752</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_60" type="spot">
+        <pose>-0.3118033988749894 -0.26755705045849465 0.01 0 -1.5707 3.769911184307752</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_61">
+        <pose>-0.3041026485551578 -0.277484797949738 0 0 0 3.832743037379548</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_61" type="spot">
+        <pose>-0.3041026485551578 -0.277484797949738 0.01 0 -1.5707 3.832743037379548</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_62">
+        <pose>-0.2957937254842823 -0.28690942118573776 0 0 0 3.8955748904513436</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_62" type="spot">
+        <pose>-0.2957937254842823 -0.28690942118573776 0.01 0 -1.5707 3.8955748904513436</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_63">
+        <pose>-0.2869094211857377 -0.2957937254842823 0 0 0 3.9584067435231396</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_63" type="spot">
+        <pose>-0.2869094211857377 -0.2957937254842823 0.01 0 -1.5707 3.9584067435231396</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_64">
+        <pose>-0.2774847979497379 -0.3041026485551579 0 0 0 4.0212385965949355</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_64" type="spot">
+        <pose>-0.2774847979497379 -0.3041026485551579 0.01 0 -1.5707 4.0212385965949355</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_65">
+        <pose>-0.26755705045849465 -0.3118033988749895 0 0 0 4.084070449666731</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_65" type="spot">
+        <pose>-0.26755705045849465 -0.3118033988749895 0.01 0 -1.5707 4.084070449666731</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_66">
+        <pose>-0.2571653589957993 -0.3188655851004031 0 0 0 4.1469023027385274</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_66" type="spot">
+        <pose>-0.2571653589957993 -0.3188655851004031 0.01 0 -1.5707 4.1469023027385274</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_67">
+        <pose>-0.24635073482034306 -0.3252613360087727 0 0 0 4.209734155810323</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_67" type="spot">
+        <pose>-0.24635073482034306 -0.3252613360087727 0.01 0 -1.5707 4.209734155810323</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_68">
+        <pose>-0.23515585831301444 -0.33096541049320394 0 0 0 4.272566008882119</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_68" type="spot">
+        <pose>-0.23515585831301444 -0.33096541049320394 0.01 0 -1.5707 4.272566008882119</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_69">
+        <pose>-0.22362491053693556 -0.33595529717765027 0 0 0 4.335397861953915</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_69" type="spot">
+        <pose>-0.22362491053693556 -0.33595529717765027 0.01 0 -1.5707 4.335397861953915</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_70">
+        <pose>-0.2118033988749895 -0.3402113032590307 0 0 0 4.39822971502571</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_70" type="spot">
+        <pose>-0.2118033988749895 -0.3402113032590307 0.01 0 -1.5707 4.39822971502571</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_71">
+        <pose>-0.1997379774329709 -0.34371663222572624 0 0 0 4.461061568097507</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_71" type="spot">
+        <pose>-0.1997379774329709 -0.34371663222572624 0.01 0 -1.5707 4.461061568097507</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_72">
+        <pose>-0.18747626291714492 -0.34645745014573776 0 0 0 4.523893421169302</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_72" type="spot">
+        <pose>-0.18747626291714492 -0.34645745014573776 0.01 0 -1.5707 4.523893421169302</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_73">
+        <pose>-0.17506664671286074 -0.34842294026289555 0 0 0 4.586725274241099</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_73" type="spot">
+        <pose>-0.17506664671286074 -0.34842294026289555 0.01 0 -1.5707 4.586725274241099</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_74">
+        <pose>-0.16255810390586264 -0.3496053456856543 0 0 0 4.649557127312894</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_74" type="spot">
+        <pose>-0.16255810390586264 -0.3496053456856543 0.01 0 -1.5707 4.649557127312894</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_75">
+        <pose>0.14999999999999997 -0.35 0 0 0 4.71238898038469</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_75" type="spot">
+        <pose>0.14999999999999997 -0.35 0.01 0 -1.5707 4.71238898038469</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_76">
+        <pose>0.16255810390586273 -0.3496053456856543 0 0 0 4.775220833456486</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_76" type="spot">
+        <pose>0.16255810390586273 -0.3496053456856543 0.01 0 -1.5707 4.775220833456486</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_77">
+        <pose>0.17506664671286085 -0.34842294026289555 0 0 0 4.838052686528282</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_77" type="spot">
+        <pose>0.17506664671286085 -0.34842294026289555 0.01 0 -1.5707 4.838052686528282</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_78">
+        <pose>0.18747626291714503 -0.3464574501457377 0 0 0 4.900884539600078</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_78" type="spot">
+        <pose>0.18747626291714503 -0.3464574501457377 0.01 0 -1.5707 4.900884539600078</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_79">
+        <pose>0.19973797743297098 -0.34371663222572624 0 0 0 4.9637163926718735</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_79" type="spot">
+        <pose>0.19973797743297098 -0.34371663222572624 0.01 0 -1.5707 4.9637163926718735</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_80">
+        <pose>0.21180339887498945 -0.3402113032590307 0 0 0 5.026548245743669</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_80" type="spot">
+        <pose>0.21180339887498945 -0.3402113032590307 0.01 0 -1.5707 5.026548245743669</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_81">
+        <pose>0.22362491053693564 -0.33595529717765027 0 0 0 5.089380098815465</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_81" type="spot">
+        <pose>0.22362491053693564 -0.33595529717765027 0.01 0 -1.5707 5.089380098815465</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_82">
+        <pose>0.23515585831301453 -0.33096541049320394 0 0 0 5.152211951887261</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_82" type="spot">
+        <pose>0.23515585831301453 -0.33096541049320394 0.01 0 -1.5707 5.152211951887261</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_83">
+        <pose>0.24635073482034314 -0.3252613360087727 0 0 0 5.215043804959057</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_83" type="spot">
+        <pose>0.24635073482034314 -0.3252613360087727 0.01 0 -1.5707 5.215043804959057</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_84">
+        <pose>0.25716535899579934 -0.31886558510040297 0 0 0 5.277875658030853</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_84" type="spot">
+        <pose>0.25716535899579934 -0.31886558510040297 0.01 0 -1.5707 5.277875658030853</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_85">
+        <pose>0.26755705045849476 -0.3118033988749894 0 0 0 5.340707511102649</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_85" type="spot">
+        <pose>0.26755705045849476 -0.3118033988749894 0.01 0 -1.5707 5.340707511102649</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_86">
+        <pose>0.277484797949738 -0.3041026485551578 0 0 0 5.403539364174445</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_86" type="spot">
+        <pose>0.277484797949738 -0.3041026485551578 0.01 0 -1.5707 5.403539364174445</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_87">
+        <pose>0.2869094211857377 -0.2957937254842823 0 0 0 5.46637121724624</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_87" type="spot">
+        <pose>0.2869094211857377 -0.2957937254842823 0.01 0 -1.5707 5.46637121724624</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_88">
+        <pose>0.2957937254842824 -0.28690942118573765 0 0 0 5.529203070318037</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_88" type="spot">
+        <pose>0.2957937254842824 -0.28690942118573765 0.01 0 -1.5707 5.529203070318037</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_89">
+        <pose>0.3041026485551579 -0.2774847979497379 0 0 0 5.592034923389832</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_89" type="spot">
+        <pose>0.3041026485551579 -0.2774847979497379 0.01 0 -1.5707 5.592034923389832</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_90">
+        <pose>0.31180339887498953 -0.26755705045849454 0 0 0 5.6548667764616285</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_90" type="spot">
+        <pose>0.31180339887498953 -0.26755705045849454 0.01 0 -1.5707 5.6548667764616285</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_91">
+        <pose>0.3188655851004031 -0.2571653589957993 0 0 0 5.717698629533424</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_91" type="spot">
+        <pose>0.3188655851004031 -0.2571653589957993 0.01 0 -1.5707 5.717698629533424</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_92">
+        <pose>0.3252613360087727 -0.24635073482034306 0 0 0 5.7805304826052195</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_92" type="spot">
+        <pose>0.3252613360087727 -0.24635073482034306 0.01 0 -1.5707 5.7805304826052195</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_93">
+        <pose>0.33096541049320394 -0.23515585831301444 0 0 0 5.843362335677016</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_93" type="spot">
+        <pose>0.33096541049320394 -0.23515585831301444 0.01 0 -1.5707 5.843362335677016</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_94">
+        <pose>0.33595529717765027 -0.22362491053693556 0 0 0 5.906194188748811</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_94" type="spot">
+        <pose>0.33595529717765027 -0.22362491053693556 0.01 0 -1.5707 5.906194188748811</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_95">
+        <pose>0.34021130325903076 -0.21180339887498936 0 0 0 5.969026041820608</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_95" type="spot">
+        <pose>0.34021130325903076 -0.21180339887498936 0.01 0 -1.5707 5.969026041820608</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_96">
+        <pose>0.34371663222572624 -0.1997379774329709 0 0 0 6.031857894892403</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_96" type="spot">
+        <pose>0.34371663222572624 -0.1997379774329709 0.01 0 -1.5707 6.031857894892403</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_97">
+        <pose>0.34645745014573776 -0.18747626291714492 0 0 0 6.094689747964199</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_97" type="spot">
+        <pose>0.34645745014573776 -0.18747626291714492 0.01 0 -1.5707 6.094689747964199</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_98">
+        <pose>0.34842294026289555 -0.17506664671286076 0 0 0 6.157521601035995</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_98" type="spot">
+        <pose>0.34842294026289555 -0.17506664671286076 0.01 0 -1.5707 6.157521601035995</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+      <visual name="led_visual_99">
+        <pose>0.3496053456856543 -0.16255810390586264 0 0 0 6.220353454107791</pose>
+        <geometry><sphere><radius>0.005</radius></sphere></geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <light name="led_light_99" type="spot">
+        <pose>0.3496053456856543 -0.16255810390586264 0.01 0 -1.5707 6.220353454107791</pose>
+        <diffuse>0 0 0 1</diffuse>
+        <specular>0 0 0 1</specular>
+        <attenuation>
+          <range>100.0</range>
+          <constant>0.8</constant>
+          <linear>0.001</linear>
+          <quadratic>0.0</quadratic>
+        </attenuation>
+        <spot>
+          <inner_angle>0.3</inner_angle>
+          <outer_angle>1.0</outer_angle>
+          <falloff>1.0</falloff>
+        </spot>
+        <cast_shadows>false</cast_shadows>
+        <intensity>0</intensity>
+        <visualize>false</visualize>
+      </light>
+    
+    </link>
+  </model>
+</sdf>

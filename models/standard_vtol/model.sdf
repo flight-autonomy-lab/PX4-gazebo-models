@@ -18,7 +18,7 @@
         </inertia>
       </inertial>
       <collision name='base_link_collision'>
-        <pose>0 0 -0.07 0 0 0</pose>
+        <pose>-0 0 -0.5 0 0 0</pose>
         <geometry>
           <box>
             <size>0.55 2.144 0.05</size>
@@ -39,11 +39,11 @@
         </surface>
       </collision>
       <visual name='base_link_visual'>
-        <pose>0.53 -1.072 -0.1 1.5707963268 0 3.1415926536</pose>
+        <pose>0 0 -0.1 0 0 -1.57</pose>
         <geometry>
           <mesh>
             <scale>0.001 0.001 0.001</scale>
-            <uri>model://standard_vtol/meshes/x8_wing.dae</uri>
+            <uri>model://standard_vtol/meshes/s.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -52,10 +52,10 @@
         </material>
       </visual>
       <visual name='left_motor_column'>
-        <pose>0 0.35 0.01 0 0 0</pose>
+        <pose>0 0.67 0.01 0 0 0</pose>
         <geometry>
           <box>
-            <size>0.74 0.03 0.03</size>
+            <size>1 0.039 0.039</size>
           </box>
         </geometry>
         <material>
@@ -64,10 +64,10 @@
         </material>
       </visual>
       <visual name='right_motor_column'>
-        <pose>0 -0.35 0.01 0 0 0</pose>
+        <pose>0 -0.67 0.01 0 0 0</pose>
         <geometry>
           <box>
-            <size>0.74 0.03 0.03</size>
+            <size>1 0.039 0.039</size>
           </box>
         </geometry>
         <material>
@@ -76,7 +76,7 @@
         </material>
       </visual>
       <visual name='m0'>
-        <pose>-0.35 0.35 0.045 0 0 0</pose>
+        <pose>-0.48 0.67 0.045 0 0 0</pose>
         <geometry>
           <cylinder>
             <length>0.035</length>
@@ -89,7 +89,7 @@
         </material>
       </visual>
       <visual name='m1'>
-        <pose>-0.35 -0.35 0.045 0 0 0</pose>
+        <pose>-0.48 -0.67 0.045 0 0 0</pose>
         <geometry>
           <cylinder>
             <length>0.035</length>
@@ -102,7 +102,7 @@
         </material>
       </visual>
       <visual name='m2'>
-        <pose>0.35 -0.35 0.045 0 0 0</pose>
+        <pose>0.48 -0.67 0.045 0 0 0</pose>
         <geometry>
           <cylinder>
             <length>0.035</length>
@@ -115,7 +115,7 @@
         </material>
       </visual>
       <visual name='m3'>
-        <pose>0.35 0.35 0.045 0 0 0</pose>
+        <pose>0.48 0.67 0.045 0 0 0</pose>
         <geometry>
           <cylinder>
             <length>0.035</length>
@@ -235,7 +235,7 @@
       </sensor>
     </link>
     <link name='rotor_0'>
-      <pose>0.35 -0.35 0.07 0 0 0</pose>
+      <pose>0.48 -0.67 0.07 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
         <mass>0.005</mass>
@@ -266,7 +266,7 @@
         </surface>
       </collision>
       <visual name='rotor_0_visual'>
-        <pose>0 0 0 0 0 0</pose>
+        <pose>0 -0 0 0 0 0</pose>
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
@@ -298,7 +298,7 @@
       </axis>
     </joint>
     <link name='rotor_1'>
-      <pose>-0.35 0.35 0.07 0 0 0</pose>
+      <pose>-0.48 0.67 0.07 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
         <mass>0.005</mass>
@@ -329,7 +329,7 @@
         </surface>
       </collision>
       <visual name='rotor_1_visual'>
-        <pose>0 0 0 0 0 0</pose>
+        <pose>-0 0 0 0 0 0</pose>
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
@@ -361,7 +361,7 @@
       </axis>
     </joint>
     <link name='rotor_2'>
-      <pose>0.35 0.35 0.07 0 0 0</pose>
+      <pose>0.48 0.67 0.07 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
         <mass>0.005</mass>
@@ -424,7 +424,7 @@
       </axis>
     </joint>
     <link name='rotor_3'>
-      <pose>-0.35 -0.35 0.07 0 0 0</pose>
+      <pose>-0.48 -0.67 0.07 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
         <mass>0.005</mass>
@@ -455,7 +455,7 @@
         </surface>
       </collision>
       <visual name='rotor_3_visual'>
-        <pose>0 0 0 0 0 0</pose>
+        <pose>-0 -0 0 0 0 0</pose>
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
@@ -519,7 +519,7 @@
         </surface>
       </collision>
       <visual name='rotor_puller_visual'>
-        <pose>0 0 -0.04 0 0 0</pose>
+        <pose>0.1 0 -1.02 0 0 0</pose>
         <geometry>
           <mesh>
             <scale>0.8 0.8 0.8</scale>
@@ -566,10 +566,10 @@
         <pose>0 0.3 0 0.00 0 0.0</pose>
       </inertial>
       <visual name='left_elevon_visual'>
-        <pose>-0.105 0.004 -0.034 1.5707963268 0 3.1415926536</pose>
+        <pose>-0.355 0.47 -0.034 1.5707963268 0 2.815926536</pose>
         <geometry>
           <mesh>
-            <scale>0.001 0.001 0.001</scale>
+            <scale>0.0014 0.0014 0.0014</scale>
             <uri>model://standard_vtol/meshes/x8_elevon_left.dae</uri>
           </mesh>
         </geometry>
@@ -593,10 +593,10 @@
         <pose>0 -0.6 0 0.00 0 0.0</pose>
       </inertial>
       <visual name='right_elevon_visual'>
-        <pose>0.281 -1.032 -0.034 1.5707963268 0 3.1415926536</pose>
+        <pose>0.62 -1.64 -0.034 1.5707963268 0 -2.815926536</pose>
         <geometry>
           <mesh>
-            <scale>0.001 0.001 0.001</scale>
+            <scale>0.0014 0.0014 0.0014</scale>
             <uri>model://standard_vtol/meshes/x8_elevon_right.dae</uri>
           </mesh>
         </geometry>
@@ -620,6 +620,7 @@
         <pose> -0.5 0 0 0.00 0 0.0</pose>
       </inertial>
     </link>
+      
     <joint name='servo_0' type='revolute'>
       <parent>base_link</parent>
       <child>left_elevon</child>
@@ -842,5 +843,17 @@
       <motorType>velocity</motorType>
     </plugin>
     <static>0</static>
+    
+<include>
+  <uri>model://gimbal</uri>
+  <name>gimbal_model</name>
+  <pose>0.6 0 -0.1 0 0 3.14</pose>
+</include>
+
+<joint name='gimbal_attachment_joint' type='fixed'>
+  <parent>base_link</parent>
+  <child>gimbal_model::cgo3_mount_link</child>
+</joint>
+
   </model>
 </sdf>

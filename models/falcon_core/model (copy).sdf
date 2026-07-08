@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdf version="1.9">
+  <model name="x500_lidar_2d">
+    <include merge="true">
+      <uri>x500</uri>
+    </include>
+    <include merge="true">
+      <uri>model://mono_cam</uri>
+      <pose>0.28 0 0.38 0 0 0</pose>
+    </include>
+    <include merge="true">
+      <uri>model://lidar_2d_v2</uri>
+      <pose>0 0 0.43 0 0 0</pose>
+    </include>
+    <joint name="LidarJoint" type="fixed">
+      <parent>base_link</parent>
+      <child>link</child>
+    </joint>
+    <joint name="CameraJoint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+    </joint>
+    <link name="cs_0">
+      <pose relative_to="base_link">0.08 0 -0.31 0 0 0</pose>
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>1e-5</ixx>
+          <iyy>1e-5</iyy>
+          <izz>1e-5</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="cs_0_visual">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1 0.1 0.1 1</ambient>
+          <diffuse>1 0.1 0.1 1</diffuse>
+        </material>
+      </visual>
+      <collision name="cs_0_collision">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+    <link name="cs_1">
+      <pose relative_to="base_link">-0.08 0 -0.31 0 0 0</pose>
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>1e-5</ixx>
+          <iyy>1e-5</iyy>
+          <izz>1e-5</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="cs_1_visual">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 1 0.1 1</ambient>
+          <diffuse>0.1 1 0.1 1</diffuse>
+        </material>
+      </visual>
+      <collision name="cs_1_collision">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+    <link name="cs_2">
+      <pose relative_to="base_link">0 0.08 -0.31 0 0 1.57</pose>
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>1e-5</ixx>
+          <iyy>1e-5</iyy>
+          <izz>1e-5</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="cs_2_visual">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.3 1 1</ambient>
+          <diffuse>0.1 0.3 1 1</diffuse>
+        </material>
+      </visual>
+      <collision name="cs_2_collision">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+    <link name="cs_3">
+      <pose relative_to="base_link">0 -0.08 -0.31 0 0 1.57</pose>
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>1e-5</ixx>
+          <iyy>1e-5</iyy>
+          <izz>1e-5</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="cs_3_visual">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1 1 0.1 1</ambient>
+          <diffuse>1 1 0.1 1</diffuse>
+        </material>
+      </visual>
+      <collision name="cs_3_collision">
+        <pose>0 0 -0.04 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.08 0.005 0.08</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+    <joint name="cs_0_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>cs_0</child>
+      <axis>
+        <xyz>-1 0 0</xyz>
+        <limit>
+          <lower>-0.5236</lower>
+          <upper>0.5236</upper>
+          <effort>1.0</effort>
+          <velocity>2.0</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <joint name="cs_1_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>cs_1</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-0.5236</lower>
+          <upper>0.5236</upper>
+          <effort>1.0</effort>
+          <velocity>2.0</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <joint name="cs_2_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>cs_2</child>
+      <axis>
+        <xyz>-1 0 0</xyz>
+        <limit>
+          <lower>-0.5236</lower>
+          <upper>0.5236</upper>
+          <effort>1.0</effort>
+          <velocity>2.0</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <joint name="cs_3_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>cs_3</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-0.5236</lower>
+          <upper>0.5236</upper>
+          <effort>1.0</effort>
+          <velocity>2.0</velocity>
+        </limit>
+      </axis>
+    </joint>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>cs_0_joint</joint_name>
+      <p_gain>10.0</p_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>cs_1_joint</joint_name>
+      <p_gain>10.0</p_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>cs_2_joint</joint_name>
+      <p_gain>10.0</p_gain>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>cs_3_joint</joint_name>
+      <p_gain>10.0</p_gain>
+    </plugin>
+    <plugin filename="libFalconControlSurfaceTorquePlugin.so" name="falcon::sim::FalconControlSurfaceTorquePlugin">
+      <link_name>base_link</link_name>
+      <cs0_joint>cs_0_joint</cs0_joint>
+      <cs1_joint>cs_1_joint</cs1_joint>
+      <cs2_joint>cs_2_joint</cs2_joint>
+      <cs3_joint>cs_3_joint</cs3_joint>
+      <k_roll>8e-05</k_roll>
+      <k_pitch>0.0005</k_pitch>
+      <max_torque>0.02</max_torque>
+      <max_roll_torque>0.02</max_roll_torque>
+      <max_pitch_torque>0.02</max_pitch_torque>
+      <debug>true</debug>
+      <debug_period_steps>1</debug_period_steps>
+      <debug_file>/tmp/falcon_cs_torque_plugin_runtime.csv</debug_file>
+      <debug_rate_hz>20.0</debug_rate_hz>
+    </plugin>
+    <!-- BEGIN vision_tail_chase_guidance FalconServoAeroTorquePlugin diagnostic block -->
+    <plugin filename="/home/jyj/Desktop/vision_tail_chase_guidance/install/vision_tail_chase_guidance_actuator8/lib/libFalconServoAeroTorquePlugin.so" name="falcon::sim::FalconServoAeroTorquePlugin">
+      <body_link>base_link</body_link>
+      <cs0_joint>cs_0_joint</cs0_joint>
+      <cs1_joint>cs_1_joint</cs1_joint>
+      <cs2_joint>cs_2_joint</cs2_joint>
+      <cs3_joint>cs_3_joint</cs3_joint>
+      <k_roll>0.05</k_roll>
+      <k_pitch>0.05</k_pitch>
+      <k_yaw>0.0</k_yaw>
+      <max_torque>0.2</max_torque>
+      <runtime_csv>/tmp/falcon_servo_aero_torque_runtime.csv</runtime_csv>
+    </plugin>
+    <!-- END vision_tail_chase_guidance FalconServoAeroTorquePlugin diagnostic block -->
+  </model>
+</sdf>
